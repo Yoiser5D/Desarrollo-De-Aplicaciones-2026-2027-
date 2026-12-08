@@ -39,9 +39,6 @@ El programa comprueba que:
 ### Precio negativo
 ![Precio negativo](gama/precio-neg.png)
 
-### Tienda 1
-![Tienda 1](gama/tienda1.png)
-
 ### Venta mayor
 ![Venta mayor](gama/venta-mayor.png)
 

@@ -56,5 +56,5 @@ El programa comprueba que:
 
 **Fecha:** 7 de diciembre de 2026.
 
-**Estudiante:** [Yoiser Bacilio Cedano Arredondo ]
+**Estudiante:** Yoiser Bacilio Cedano Arredondo 
 

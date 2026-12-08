@@ -42,7 +42,8 @@ El programa comprueba que:
 ### Venta mayor
 ![Venta mayor](gama/venta-mayor.png)
 
-
+### Nombre vacio
+![Nombre vacio](gama/nombre-vacio.png)
 
 
 

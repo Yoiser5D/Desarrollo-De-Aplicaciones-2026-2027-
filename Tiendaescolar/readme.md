@@ -34,17 +34,16 @@ El programa comprueba que:
 - Las cantidades de venta y reabastecimiento sean mayores que cero.
 - No se vendan más unidades de las disponibles.
 
+## Capturas del programa
 
-## Capturas del codigo 3 casos malo  y uno bueno
+### Precio negativo
+![Precio negativo](gama/precio-neg.png)
 
-### precio negativo
+### Tienda 1
+![Tienda 1](gama/tienda1.png)
 
-![Precio negativo](gama/precio-neg)
-
-### nombre vacio
-
-### venta mayor de la existente 
-
+### Venta mayor
+![Venta mayor](gama/venta-mayor.png)
 
 
 

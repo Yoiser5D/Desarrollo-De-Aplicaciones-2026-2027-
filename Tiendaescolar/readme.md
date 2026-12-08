@@ -11,7 +11,7 @@ El sistema permite registrar productos, consultar su información, realizar vent
 
 ## 💻 Tecnologías utilizadas
 - Lenguaje: C#
-- Entorno de desarrollo: Visual Studio 2017
+- Entorno de desarrollo: Visual Studio 2026
 - Programación Orientada a Objetos (POO).
 
 

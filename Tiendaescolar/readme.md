@@ -39,6 +39,8 @@ El programa comprueba que:
 
 ### precio negativo
 
+![Precio negativo](Tiendaescolar/gama/precio-neg.pgn)
+
 ### nombre vacio
 
 ### venta mayor de la existente 

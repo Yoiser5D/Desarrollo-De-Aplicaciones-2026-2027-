@@ -39,7 +39,7 @@ El programa comprueba que:
 
 ### precio negativo
 
-![Precio negativo](gama/precio-neg.pgn)
+![Precio negativo](gama/precio-neg)
 
 ### nombre vacio
 
